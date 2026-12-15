@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 세입자 문서 키트 — 정적 도구와 임대차 가이드
+Sitemap: https://gidon0616.github.io/tenant-doc-kit/sitemap.xml

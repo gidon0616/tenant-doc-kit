@@ -29,3 +29,26 @@
 ## 라이선스
 
 개인용으로 공개합니다.
+
+## 사이트 구성 (2026-12-15 추가)
+
+| 파일 | 설명 |
+| --- | --- |
+| `index.html` | 도구 본체 + 메인 페이지 가이드 섹션(5개 아코디언) |
+| `guides/` | 유입용 가이드 글 5편 + 목록 페이지 |
+| `assets/guide.css` | 가이드 페이지 공용 스타일 |
+| `robots.txt`, `sitemap.xml` | 검색엔진 수집용 |
+
+### 분석·검색 등록
+
+- Google Analytics 4: 계정 `이기돈` / 속성 `세입자 문서 키트` / 측정 ID **G-GWTRDWBTHV** (gtag.js를 각 페이지 `<head>`에 삽입)
+- Google Search Console: URL 접두어 `https://gidon0616.github.io/tenant-doc-kit/`, HTML 태그 확인
+- 네이버 서치어드바이저: 사이트 등록 후 확인 태그 반영
+
+### 가이드 글
+
+- `guides/gaengsin-yogu.html` — 계약갱신요구권 통보 기간(6개월~2개월 전)과 방법
+- `guides/muksijeok-gaengsin.html` — 묵시적 갱신 계약의 3개월 해지
+- `guides/naeyong-jeungmyeong.html` — 인터넷우체국 내용증명 규격(A4 여백 20/40/15mm)과 발송
+- `guides/5-percent-sanghan.html` — 전월세 5% 상한 계산과 적용 범위
+- `guides/imchagwon-deunggi.html` — 보증금 반환과 임차권등기명령 순서

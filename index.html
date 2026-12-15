@@ -3,8 +3,50 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>세입자 문서 키트</title>
-<meta name="description" content="주택임대차 통지기한 계산과 계약갱신요구서·갱신거절 통지서·보증금 반환 내용증명·임차권등기명령 안내서 초안을 만드는 도구" />
+<title>세입자 문서 키트 — 계약갱신요구·통지기한 계산과 서류 초안</title>
+<meta name="description" content="만기일만 넣으면 주택임대차 통지기한(6개월~2개월 전)과 5% 상한이 계산되고, 계약갱신요구서·갱신거절 통지서·보증금 반환 내용증명·임차권등기명령 안내서 초안이 바로 만들어집니다. 입력한 내용은 브라우저 밖으로 나가지 않습니다." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<link rel="canonical" href="https://gidon0616.github.io/tenant-doc-kit/" />
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://gidon0616.github.io/tenant-doc-kit/sitemap.xml" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="세입자 문서 키트" />
+<meta property="og:title" content="세입자 문서 키트 — 계약갱신요구·통지기한 계산과 서류 초안" />
+<meta property="og:description" content="만기일만 넣으면 통지기한과 5% 상한이 계산되고, 통지서·내용증명 초안이 바로 나옵니다. 계산과 서류는 기기 안에서만 만들어집니다." />
+<meta property="og:url" content="https://gidon0616.github.io/tenant-doc-kit/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="세입자 문서 키트 — 계약갱신요구·통지기한 계산과 서류 초안" />
+<meta name="twitter:description" content="만기일만 넣으면 통지기한과 5% 상한이 계산되고, 통지서·내용증명 초안이 바로 나옵니다." />
+<meta name="google-site-verification" content="wSMnWrKbOVPJc-97Lp__CigzjevmJWjy-rgA7jpR6p4" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication",
+ "name":"세입자 문서 키트",
+ "url":"https://gidon0616.github.io/tenant-doc-kit/",
+ "applicationCategory":"UtilitiesApplication",
+ "operatingSystem":"Any (웹 브라우저)",
+ "browserRequirements":"JavaScript",
+ "inLanguage":"ko",
+ "description":"주택임대차 통지기한(만기 6개월~2개월 전)과 5% 상한을 계산하고, 계약갱신요구서·갱신거절 통지서·보증금 반환 내용증명·임차권등기명령 안내서 초안을 만드는 무료 웹 도구입니다.",
+ "isAccessibleForFree":true,
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},
+ "featureList":["주택임대차 통지기한 계산","계약갱신요구서 초안","갱신거절·해지 통지서 초안","보증금 반환 내용증명 초안","임차권등기명령 안내서 초안","전월세 5% 상한 계산","인쇄용 A4 서식(PDF)"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[
+ {"@type":"Question","name":"계약갱신요구권은 언제까지 통보해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"임대차기간이 끝나기 6개월 전부터 2개월 전까지의 기간 안에 임대인에게 도달해야 합니다(주택임대차보호법 제6조제1항, 제6조의3제1항). 이 기간을 지나면 요구할 수 없고, 갱신되면 기간은 2년이며 요구권은 1회만 쓸 수 있습니다."}},
+ {"@type":"Question","name":"묵시적 갱신된 계약은 어떻게 해지하나요?","acceptedAnswer":{"@type":"Answer","text":"임대인이 만기 6개월 전부터 2개월 전까지 갱신거절을 통지하지 않으면 계약은 2년으로 자동 갱신됩니다. 이때 임차인은 언제든지 해지 통지를 할 수 있고, 임대인이 통지를 받은 날부터 3개월이 지나면 효력이 생깁니다(제6조의2)."}},
+ {"@type":"Question","name":"인터넷우체국 내용증명은 어떤 규격으로 만들어야 하나요?","acceptedAnswer":{"@type":"Answer","text":"A4 세로에 여백은 위 20mm, 아래 40mm, 좌우 15mm 이상이어야 하며, pdf·hwp·doc·docx 등으로 올릴 수 있습니다. 쪽번호나 머리말·꼬리말이 있으면 업로드가 되지 않습니다."}},
+ {"@type":"Question","name":"전월세는 얼마까지 오를 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"증액청구는 약정한 차임이나 보증금의 20분의 1(5%)을 초과할 수 없습니다(제7조제2항). 증액한 뒤 1년 이내에는 다시 증액을 청구할 수 없고, 지방자치단체가 조례로 5%보다 낮게 정한 경우에는 그 비율이 적용됩니다."}},
+ {"@type":"Question","name":"보증금을 못 받았는데 이사해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"임차권등기명령(제3조의3)을 신청해 등기부에 임차권등기가 기재된 것을 확인한 뒤 이사해야 대항력과 우선변제권이 유지됩니다. 등기가 되기 전에 전출·이사하면 그 시점에 권리가 끊길 수 있습니다."}}
+]}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GWTRDWBTHV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', 'G-GWTRDWBTHV');
+</script>
 <meta name="theme-color" content="#EDE6D6" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)" />
 <style>
@@ -886,6 +928,114 @@ h1{
   .doc-empty{ display:none; }
   a{ color:#000; text-decoration:none; }
 }
+/* ───────────────────────── guides (SEO 유입용) ───────────────────────── */
+.guides{
+  position:relative;
+  z-index:1;
+  max-width:1140px;
+  margin:46px auto 0;
+  padding:0 18px;
+}
+.guide-head{
+  border-top:1px solid var(--line);
+  padding-top:24px;
+  margin:0 0 18px;
+}
+.g-kicker{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:.14em;
+  color:var(--red);
+  margin:0 0 8px;
+}
+.guide-head h2{
+  font-family:var(--serif);
+  font-size:25px;
+  line-height:1.3;
+  font-weight:800;
+  letter-spacing:-.02em;
+  margin:0 0 8px;
+}
+.g-lede{ color:var(--ink-2); font-size:13.5px; margin:0; max-width:62ch; }
+.g-list{ display:grid; gap:10px; }
+.g-item{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:2px;
+  box-shadow:var(--shadow);
+  min-width:0;
+}
+.g-item > summary{
+  list-style:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:13px 15px;
+  font-size:14px;
+  font-weight:700;
+  line-height:1.4;
+}
+.g-item > summary::-webkit-details-marker{ display:none; }
+.g-item > summary:focus-visible{ outline:2px solid var(--navy); outline-offset:2px; }
+.g-item > summary .g-n{
+  font-family:var(--mono);
+  font-size:10px;
+  color:var(--red);
+  letter-spacing:.06em;
+  flex:0 0 auto;
+}
+.g-item > summary .g-t{ flex:1 1 auto; min-width:0; }
+.g-item > summary .g-ic{
+  font-family:var(--mono);
+  font-size:14px;
+  color:var(--ink-3);
+  flex:0 0 auto;
+  transition:transform .15s ease;
+}
+.g-item[open] > summary{ border-bottom:1px solid var(--line-2); }
+.g-item[open] > summary .g-ic{ transform:rotate(45deg); }
+.g-body{
+  padding:12px 15px 15px;
+  font-size:13px;
+  line-height:1.72;
+  color:var(--ink-2);
+}
+.g-body p{ margin:0 0 9px; }
+.g-body ul{ margin:0 0 10px; padding-left:17px; }
+.g-body li{ margin:0 0 4px; }
+.g-body b{ color:var(--ink); }
+.g-more{
+  display:inline-block;
+  margin-top:2px;
+  font-size:12px;
+  font-weight:700;
+  color:var(--navy);
+  text-decoration:none;
+}
+.g-more:hover{ color:var(--red); text-decoration:underline; }
+.g-all{ margin:16px 0 0; text-align:right; font-size:12px; font-weight:700; }
+.g-all a{ color:var(--ink-2); text-decoration:none; }
+.g-all a:hover{ color:var(--red); text-decoration:underline; }
+/* masthead quick links */
+.masthead .quick{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 14px;
+  margin:12px 0 0;
+  padding:0;
+  font-size:11.5px;
+  font-weight:700;
+}
+.masthead .quick a{ color:var(--ink-2); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px; }
+.masthead .quick a:hover{ color:var(--red); border-color:var(--red); }
+@media (min-width:980px){
+  .guides{ padding:0 22px; }
+  .guide-head h2{ font-size:29px; }
+  .g-list{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:12px; }
+  .g-body{ font-size:13.5px; }
+}
+
 </style>
 </head>
 <body>
@@ -897,6 +1047,13 @@ h1{
     <p class="kicker">주택임대차보호법 · 통지기한 · 서류 4종</p>
     <h1>세입자 문서 키트</h1>
     <p class="lede">집주인에게 보낼 통지서를, 기한에 맞춰 서류로. 만기일만 넣으면 날짜와 초안이 바로 나옵니다.</p>
+    <nav class="quick" aria-label="바로가기">
+      <a href="#s-info">계약 정보</a>
+      <a href="#s-time">통지기한 계산</a>
+      <a href="#s-cap">5% 상한</a>
+      <a href="#s-docs">서류 4종</a>
+      <a href="#s-guide">가이드</a>
+    </nav>
     <p class="kicker" style="margin-top:8px;letter-spacing:.02em;font-family:var(--sans);font-weight:700">※ 법률 자문이 아닌 참고용 초안 도구입니다.</p>
   </div>
   <div class="seal" aria-hidden="true"><span>참고용<small>DRAFT</small></span></div>
@@ -906,7 +1063,7 @@ h1{
   <div class="col-left">
 
     <!-- 01 계약 정보 -->
-    <section class="sheet" aria-labelledby="h-info">
+    <section class="sheet" id="s-info" aria-labelledby="h-info">
       <div class="tab"><span class="n">01</span>계약 정보</div>
       <div class="sheet-head">
         <h2 id="h-info">내 계약 적어 넣기</h2>
@@ -976,7 +1133,7 @@ h1{
     </section>
 
     <!-- 02 기한 -->
-    <section class="sheet" aria-labelledby="h-time">
+    <section class="sheet" id="s-time" aria-labelledby="h-time">
       <div class="tab"><span class="n">02</span>기한 계산</div>
       <div class="sheet-head">
         <h2 id="h-time">날짜가 전부입니다</h2>
@@ -1018,7 +1175,7 @@ h1{
     </section>
 
     <!-- 03 5% 상한 -->
-    <section class="sheet" aria-labelledby="h-cap">
+    <section class="sheet" id="s-cap" aria-labelledby="h-cap">
       <div class="tab"><span class="n">03</span>5% 상한</div>
       <div class="sheet-head">
         <h2 id="h-cap">얼마까지 올릴 수 있나</h2>
@@ -1089,8 +1246,86 @@ h1{
   </div>
 </main>
 
+<section class="guides no-print" id="s-guide" aria-labelledby="h-guide">
+  <div class="guide-head">
+    <p class="g-kicker">READ &amp; USE · 가이드</p>
+    <h2 id="h-guide">기한과 서류, 다섯 가지만 알면 됩니다</h2>
+    <p class="g-lede">계약갱신요구권 통보 기간, 묵시적 갱신 3개월 해지, 인터넷우체국 내용증명 규격, 전월세 5% 상한, 보증금 반환과 임차권등기명령 — 실제로 가장 많이 막히는 지점을 주택임대차보호법 조문과 함께 정리했습니다. 각 항목은 전문 글로 이어집니다.</p>
+  </div>
+
+  <div class="g-list">
+    <details class="g-item" open>
+      <summary><span class="g-n">01</span><span class="g-t">계약갱신요구권, 언제까지 통보해야 하나</span><span class="g-ic" aria-hidden="true">+</span></summary>
+      <div class="g-body">
+        <p>계약갱신요구권은 임대차기간이 끝나기 <b>6개월 전부터 2개월 전까지</b> 임대인에게 <b>도달</b>해야 합니다(제6조제1항·제6조의3제1항). 기간을 넘기면 권리가 사라지고, 기간 안에 요구하면 임대인은 정당한 사유 없이 거절하지 못합니다.</p>
+        <ul>
+          <li>갱신되면 기간은 <b>2년</b>, 요구권은 <b>1회</b>만</li>
+          <li>형식은 자유지만, 증명을 위해 <b>내용증명</b>이 가장 안전</li>
+          <li>받는 주소는 등기부등본의 소유자 주소로 확인</li>
+        </ul>
+        <a class="g-more" href="guides/gaengsin-yogu.html">계약갱신요구권 전체 글 보기 →</a>
+      </div>
+    </details>
+
+    <details class="g-item">
+      <summary><span class="g-n">02</span><span class="g-t">묵시적 갱신된 계약, 3개월 해지</span><span class="g-ic" aria-hidden="true">+</span></summary>
+      <div class="g-body">
+        <p>임대인이 만기 6개월~2개월 전에 갱신거절을 통지하지 않으면 계약은 전과 같은 조건으로 <b>2년 자동 갱신</b>됩니다. 이렇게 묵시적으로 갱신된 계약은 임차인만 해지할 수 있고, <b>통지를 받은 날부터 3개월</b>이 지나야 효력이 생깁니다(제6조의2).</p>
+        <ul>
+          <li>기산일은 발송일이 아니라 <b>도달일</b></li>
+          <li>임대인은 이 방법으로 중간 해지를 할 수 없음</li>
+          <li>이사·보증금 반환 일정은 효력 발생일 기준으로</li>
+        </ul>
+        <a class="g-more" href="guides/muksijeok-gaengsin.html">3개월 해지 전체 글 보기 →</a>
+      </div>
+    </details>
+
+    <details class="g-item">
+      <summary><span class="g-n">03</span><span class="g-t">인터넷우체국 내용증명 규격과 보내는 법</span><span class="g-ic" aria-hidden="true">+</span></summary>
+      <div class="g-body">
+        <p>내용증명은 <b>언제 어떤 내용을 보냈는지</b>를 우체국이 증명하는 등기 우편입니다. 인터넷우체국에서는 24시간 접수할 수 있지만 규격을 틀리면 업로드가 막힙니다.</p>
+        <ul>
+          <li>A4 세로 · 여백 <b>위 20mm · 아래 40mm · 좌우 15mm 이상</b></li>
+          <li><b>쪽번호·머리말·꼬리말</b>이 있으면 업로드 불가</li>
+          <li>pdf·hwp·doc 등으로 저장해 첨부, 접수 후 1시간 이내 취소 가능</li>
+        </ul>
+        <a class="g-more" href="guides/naeyong-jeungmyeong.html">내용증명 규격·발송법 전체 글 보기 →</a>
+      </div>
+    </details>
+
+    <details class="g-item">
+      <summary><span class="g-n">04</span><span class="g-t">전월세 5% 상한, 얼마까지 오르나</span><span class="g-ic" aria-hidden="true">+</span></summary>
+      <div class="g-body">
+        <p>증액청구는 약정한 차임·보증금의 <b>20분의 1(5%)</b>을 넘을 수 없습니다(제7조제2항). 5%는 반드시 올려줘야 하는 금액이 아니라 <b>올릴 수 있는 최대치</b>이고, 증액한 뒤 <b>1년 이내</b>에는 다시 청구할 수 없습니다.</p>
+        <ul>
+          <li>보증금·차임을 각각 5%로 계산</li>
+          <li>갱신요구권을 쓰지 않고 새 계약하면 상한이 적용되지 않음</li>
+          <li>지자체 조례로 상한을 더 낮출 수 있음</li>
+        </ul>
+        <a class="g-more" href="guides/5-percent-sanghan.html">5% 상한 전체 글 보기 →</a>
+      </div>
+    </details>
+
+    <details class="g-item">
+      <summary><span class="g-n">05</span><span class="g-t">보증금 반환과 임차권등기명령 순서</span><span class="g-ic" aria-hidden="true">+</span></summary>
+      <div class="g-body">
+        <p>계약이 끝났는데 보증금이 안 돌아오면, 임대인 동의 없이 법원에 <b>임차권등기명령</b>을 신청할 수 있습니다(제3조의3). 다만 <b>등기가 기재된 것을 확인한 뒤</b> 이사해야 대항력·우선변제권이 유지됩니다.</p>
+        <ul>
+          <li>요건은 임대차 종료 + 보증금 미반환, 인지 2,000원</li>
+          <li>등기 전에 전출하면 그 시점에 권리가 끊길 수 있음</li>
+          <li>말소는 보증금을 받은 뒤에, 비용은 임대인에게 청구</li>
+        </ul>
+        <a class="g-more" href="guides/imchagwon-deunggi.html">임차권등기명령 전체 글 보기 →</a>
+      </div>
+    </details>
+  </div>
+
+  <p class="g-all"><a href="guides/index.html">가이드 전체 보기 →</a></p>
+</section>
+
 <footer class="colophon">
   <p><b>근거 법령</b> · 주택임대차보호법 제6조(계약의 갱신), 제6조의2(묵시적 갱신의 해지), 제6조의3(계약갱신 요구), 제7조(차임 등의 증감청구권), 제3조의3(임차권등기명령) / 부칙(법률 제17363호, 2020. 6. 9. — 통지기간 2개월, 2020. 12. 10. 시행), 부칙(법률 제17470호, 2020. 7. 31. — 갱신요구권·5% 상한)</p>
+  <p><b>가이드</b> · <a href="guides/gaengsin-yogu.html">계약갱신요구권</a> · <a href="guides/muksijeok-gaengsin.html">묵시적 갱신 3개월 해지</a> · <a href="guides/naeyong-jeungmyeong.html">내용증명 규격</a> · <a href="guides/5-percent-sanghan.html">5% 상한</a> · <a href="guides/imchagwon-deunggi.html">임차권등기명령</a> · <a href="guides/index.html">전체 보기</a></p>
   <p><b>이 도구는 법률 자문이 아닙니다.</b> 계산 결과와 초안은 참고용입니다. 발송 전에 계약서 원문과 사실관계를 확인하고, 다툼이 있는 사안은 법률구조공단(국번없이 132)·주택임대차분쟁조정위원회·변호사의 확인을 받으세요.</p>
   <p style="font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;margin-top:8px">TENANT DOCUMENT KIT · 계산과 서류는 기기 안에서만 만들어지고 어디로도 전송되지 않습니다</p>
 </footer>
