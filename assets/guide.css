@@ -133,6 +133,18 @@ th{ background:var(--paper-2); font-size:12px; letter-spacing:.04em; color:var(-
 .related li a{ font-weight:700; text-decoration:none; }
 .related li span{ display:block; font-size:13px; color:var(--ink-3); }
 
+/* 제휴(광고) 슬롯 — 인쇄 시 제외 */
+.adslot{ margin:34px 0 0; }
+.adslot-in{
+  border:1px solid var(--line); border-radius:2px; background:var(--paper);
+  padding:13px 16px 11px; text-align:center;
+}
+.adslot-lab{
+  font-family:var(--mono); font-size:9.5px; letter-spacing:.14em;
+  color:var(--ink-3); margin:0 0 8px;
+}
+.adslot-note{ margin:9px 0 0; font-size:11px; line-height:1.55; color:var(--ink-3); }
+
 /* disclaimer + footer */
 .disclaim{
   margin:34px 0 0; padding:14px 16px; border:1px solid var(--line); border-radius:2px;
@@ -161,4 +173,8 @@ footer .mono{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; }
   h1{ font-size:24px; }
   body{ font-size:15.5px; }
   article h2{ font-size:19px; }
+}
+
+@media print{
+  .no-print{ display:none !important; }
 }
